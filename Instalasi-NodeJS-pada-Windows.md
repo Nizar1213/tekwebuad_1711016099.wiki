@@ -1,0 +1,12 @@
+Welcome to the tekwebuad_1711016099 wiki!
+1. NodeJS
+Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbasis web dan ditulis dalam sintaks bahasa pemrograman JavaScript.Untuk mengeksekusi Javascript sebagai bahasa server diperlukan engine yang cepat dan mempunyai performansi yang bagus.Berbeda dengan bahasa pemrograman sisi server pada umumnya yang bersifat blocking, Node.js bersifat non-blocking, sebagaimana halnya JavaScript bekerja.Node.js pertama kali diciptakan dan diperkenalkan oleh Ryan Dahl, pada tahun 2009 sehingga JavaScript bisa digunakan sebagai bahasa pemrograman di sisi server, sekelas dengan PHP, ASP, C#, Ruby dan lain sebagainya.
+2. Langkah-langkah instalasi NodeJS
+* Download Node.JS Installer 
+* Jalankan file msi yang sudah didownload.
+* Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai.
+* Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna.
+3. Screenshot
+
+
+
