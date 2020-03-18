@@ -7,6 +7,9 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 * Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai.
 * Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna.
 3. Screenshot
+![tekweb2](https://user-images.githubusercontent.com/62318506/76924528-2daa9e80-6909-11ea-9a24-aa6cd67c4709.PNG)
+![tekweb](https://user-images.githubusercontent.com/62318506/76924531-30a58f00-6909-11ea-9a8a-1d3f492f8c8c.PNG)
+![tekweb1](https://user-images.githubusercontent.com/62318506/76924533-313e2580-6909-11ea-981e-eb8afdaf4a7c.PNG)
 
 
 
