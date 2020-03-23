@@ -5,7 +5,7 @@
 * jika sudah jalankan perintah ng new tekweb1711016099
 * jalankan perintah cd tekweb1711016099
 * jalankan perintah ng serve
-* edit pada file app.component.html
+* buat file baru halaman utama dengan menjalankan perintah ng generate component halaman-utama
 <div style="text-align:center">
   <h1>
     NIZAR ROBBANI
